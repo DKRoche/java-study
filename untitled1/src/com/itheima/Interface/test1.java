@@ -4,9 +4,15 @@ package com.itheima.Interface;
 public class test1 {
     public static void main(String[] args) {
         Frog f = new Frog("小青", 1);
+        Animal g = new Frog("小绿", 2);//这样定义只能用animal类的方法
+
         System.out.println(f.getName() + ", " + f.getAge());
         f.eat();
         f.swim();
+
+        System.out.println(g.getName() + ", " + g.getAge());
+        g.eat();
+        //g.swim();父类没有这个方法，无法执行
     }
 }
 
@@ -44,6 +50,7 @@ abstract class Animal{
     public abstract void eat();
 }
 
+
 class Rabbit extends Animal{
     public Rabbit() {
     }
@@ -57,6 +64,7 @@ class Rabbit extends Animal{
         System.out.println("兔子在吃胡萝卜");
     }
 }
+
 
 class Frog extends Animal implements Swim{
     public Frog() {
@@ -76,6 +84,7 @@ class Frog extends Animal implements Swim{
         System.out.println("青蛙在吃虫子");
     }
 }
+
 
 class Dog extends Animal implements Swim{
     public Dog() {
