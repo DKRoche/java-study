@@ -1,17 +1,43 @@
 package com.itheima.pojo;
 
+import lombok.*;
+
+//简化下面构造方法
+/*
+@Setter
+@Getter
+@ToString
+@EqualsAndHashCode*/
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class Student {
-    private Integer studentId;
+    private Integer id;
     private String name;
     private String major;
     private Integer score;
 
-    public Integer getStudentId() {
-        return studentId;
+
+/*
+    public Student() {
+
     }
 
-    public void setStudentId(Integer studentId) {
-        this.studentId = studentId;
+    public Student(Integer id, String name, String major, Integer score) {
+        this.id = id;
+        this.name = name;
+        this.major = major;
+        this.score = score;
+    }
+
+
+    public Integer getId() {
+        return id;
+    }
+
+    public void setId(Integer id) {
+        this.id = id;
     }
 
     public String getName() {
@@ -38,13 +64,14 @@ public class Student {
         this.score = score;
     }
 
+
     @Override
     public String toString() {
         return "Student{" +
-                "studentId=" + studentId +
+                "id=" + id +
                 ", name='" + name + '\'' +
                 ", major='" + major + '\'' +
                 ", score=" + score +
                 '}';
-    }
+    }*/
 }
