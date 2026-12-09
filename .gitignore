@@ -1,0 +1,21 @@
+# Build output
+target/
+out/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local MySQL settings
+application-local.properties

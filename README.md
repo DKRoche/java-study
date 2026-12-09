@@ -1,46 +1,24 @@
-<<<<<<< HEAD
-# ccnu
+# java-study
 
-#### 介绍
-这里是测试仓库
-=======
-# Java-Study
+Java 学习代码合集，包括基础语法、Swing、Maven、Spring Boot 和 MyBatis。
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
->>>>>>> 403a5c8468bd725f19efc725bcba494c1bf3b261
+## 目录
 
-#### 软件架构
-软件架构说明
+| 目录 | 内容 |
+| --- | --- |
+| `untitled1/src/com/itheima` | 集合、异常、继承、多态、接口、查找和排序等练习 |
+| `untitled1/src/com/jigsaw/ui` | Swing 拼图练习，入口是 `com.jigsaw.ui.App` |
+| `maven-demo` | Maven 依赖和构建配置练习 |
+| `springboot-web-quickstart` | Web 接口、请求参数、MyBatis 查询和 AOP 练习 |
 
+## 本地运行
 
-#### 安装教程
+- 用 IntelliJ IDEA 打开项目。基础练习直接运行对应类的 `main()`。拼图示例使用了本机绝对图片路径，运行前按自己的目录调整。
+- `maven-demo` 的编译目标为 Java 21，Spring Boot 模块为 Java 17。用 JDK 21 和 Maven 可以编译这两个模块。
+- 启动 Spring Boot 前，先配置 MySQL。可在 `springboot-web-quickstart/application-local.properties` 中设置 `spring.datasource.url`、`spring.datasource.username` 和 `spring.datasource.password`，也可用对应的 `SPRING_DATASOURCE_*` 环境变量。
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+```powershell
+mvn -f springboot-web-quickstart/pom.xml spring-boot:run
+```
 
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+英文说明见 [README.en.md](README.en.md)。

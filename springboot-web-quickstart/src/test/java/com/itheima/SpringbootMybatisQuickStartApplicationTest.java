@@ -18,7 +18,7 @@ application.properties连接数据库
 @SpringBootTest //把整个 Spring Boot 环境启动起来，这样 @Autowired 才能生效
 class SpringbootMybatisQuickStartApplicationTest {
 
-    //自动从 Spring 容器里找一个合适的对象
+    //自动从 Spring Ioc 容器里找一个合适的对象
     @Autowired
     private StudentMapper studentMapper;
 

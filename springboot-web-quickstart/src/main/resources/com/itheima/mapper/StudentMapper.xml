@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+实现数据库操作方式一：在mapper.StudentMapper.java里用 注解声明
+            方式二：xml映射文件
+1.一个接口对应一个映射文件，并且在resources里面 同包同名com.itheima.mapper.StudentMapper
+2.namnespace属性需要与Mapper接口全限定名一致
+3.sql语句的id与Mapper接口的方法名需要一致，返回类型resultType也一致
+-->
+
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.itheima.mapper.StudentMapper">
+
+    <select id="list" resultType="com.itheima.pojo.Student">
+        select * from student
+    </select>
+
+</mapper>

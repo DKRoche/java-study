@@ -5,7 +5,7 @@ import org.apache.ibatis.annotations.*;
 
 import java.util.List;
 
-@Mapper //自动生成这个专门访问数据库的接口的实现类，并交给 Spring 容器
+@Mapper //自动生成这个专门访问数据库的接口的实现类bean，并交给 SpringIoc 容器
 public interface StudentMapper {
 
     //查询数据
